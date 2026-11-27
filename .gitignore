@@ -1,0 +1,13 @@
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+
+# Arquivos locais do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configurações locais de editores
+.vscode/
+.idea/
