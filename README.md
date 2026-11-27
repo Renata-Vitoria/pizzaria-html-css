@@ -26,6 +26,10 @@ O projeto não utiliza JavaScript, bibliotecas ou frameworks externos.
 
 ![Demonstração da Alessio's Pizzaria](assets/pizzaria-preview.png)
 
+🔗 [Acessar o site da pizzaria](https://renata-vitoria.github.io/pizzaria-html-css/)
+
+🔗 [Ver código no GitHub](https://github.com/Renata-Vitoria/pizzaria-html-css)
+
 <!-- Captura reservada: assets/pizzaria-preview.png -->
 
 ## Aprendizados
